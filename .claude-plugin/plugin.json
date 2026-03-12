@@ -1,0 +1,10 @@
+{
+  "name": "claudemud",
+  "description": "MUD fantasy overlay for Claude Code with RPG mechanics",
+  "version": "0.1.0",
+  "author": {
+    "name": "Giuseppe Moscarella"
+  },
+  "repository": "https://github.com/bytecodeguru/claudemud",
+  "license": "MIT"
+}

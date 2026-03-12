@@ -22,6 +22,12 @@ Giuseppe. Progetto personale, one-man audience. Potenzialmente mostrabile a coll
 2. **Overlay attivabile** — Accendibile e spegnibile per sessione, per progetto, o globalmente. Quando è spento, Claude Code si comporta normalmente.
 3. **Incrementale** — Il progetto cresce per fasi, ognuna auto-contenuta e utilizzabile. Non serve completare tutto per divertirsi.
 4. **Fedele al mood** — L'ispirazione è la famiglia ROM/DikuMUD. Il tono è fantasy classico, serio, immersivo — non parodia né ironia forzata. Il paragone coding/fantasy è già intrinsecamente divertente; non serve calcarne la mano.
+5. **Allineamento reale** — Ogni meccanica di gioco deve corrispondere a qualcosa che esiste già nel mondo reale del developer. Se bisogna inventare un vincolo artificiale, probabilmente non serve. Le conseguenze di gioco stimolano il role play ma non bloccano mai il lavoro. Esempi di allineamento naturale:
+   - Mana ↔ token della subscription (finiscono insieme, il riposo in-game coincide col riposo reale)
+   - HP ↔ errori/fallimenti (build failure, test rossi = danno subìto)
+   - XP ↔ lavoro completato (commit, PR merged, issue chiuse — risultati, non tempo speso)
+   - Riposo ↔ pause reali (inattività = rigenerazione)
+   - Veleno/debuff ↔ code smell (lint warning, TODO accumulati, dipendenze outdated)
 
 ## Evoluzione
 
@@ -74,3 +80,7 @@ Il progetto cresce per iterazioni incrementali, non per fasi rigide. Flavor e me
 - Mobile o web UI
 - Supporto per MUD engine reali (telnet, protocolli MUD)
 - Distribuzione pubblica o packaging per marketplace
+
+## Future Work
+
+- **Port OCaml**: raggiunto un primo MVP giocabile, fork del progetto e riscrittura in OCaml a scopi didattici. Il design e i test della versione TypeScript fanno da specifica.

@@ -1,0 +1,17 @@
+{
+  "name": "claudemud",
+  "version": "0.1.0",
+  "description": "MUD fantasy overlay for Claude Code with RPG mechanics",
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/cli.ts --compile --outfile dist/claudemud",
+    "test": "bun test",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "biome check . && bun test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.0",
+    "@types/bun": "^1.2.0"
+  }
+}
